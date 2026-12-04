@@ -14,12 +14,12 @@ x install kite-tui
 
 ## Code insight
 
-Total: **5,507** lines of code across **22** files in the top 5 languages.
+Total: **5,509** lines of code across **22** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 5,448 | 0 | 715 | 17 |
-| Toml | 59 | 8 | 4 | 3 |
+| Toml | 61 | 10 | 5 | 3 |
 | Markdown | 0 | 131 | 50 | 2 |
 
 ## Source
@@ -29,8 +29,8 @@ Total: **5,507** lines of code across **22** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.1.1` (2026-05-24)
-- **Last commit**: 2026-11-29
+- **Latest**: `0.1.2` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 16
 
 ## Popularity
@@ -39,39 +39,39 @@ Total: **5,507** lines of code across **22** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 55 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 91
+- **Releases**: 3 · **Merged PRs**: 57 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 93
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 9 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-03 | 0 | 21 | 0 | 0 | 0 | 21 |
-| 90d | 2026-09-03 | 0 | 29 | 0 | 0 | 0 | 27 |
-| last180d | 2026-06-05 | 0 | 51 | 0 | 0 | 0 | 51 |
-| 360d | 2025-12-07 | 2 | 55 | 0 | 0 | 0 | 90 |
-| last720d | 2024-12-12 | 2 | 55 | 0 | 0 | 0 | 91 |
+| 30d | 2026-11-04 | 1 | 11 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-05 | 1 | 23 | 0 | 0 | 0 | 23 |
+| 90d | 2026-09-05 | 1 | 29 | 0 | 0 | 0 | 29 |
+| last180d | 2026-06-07 | 1 | 53 | 0 | 0 | 0 | 53 |
+| 360d | 2025-12-09 | 3 | 57 | 0 | 0 | 0 | 92 |
+| last720d | 2024-12-14 | 3 | 57 | 0 | 0 | 0 | 93 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dist-manifest.json](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/dist-manifest.json) | 20.2 KiB | `other` |
-| [kite-tui-aarch64-apple-darwin.tar.xz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-aarch64-apple-darwin.tar.xz) | 2.9 MiB | `native/darwin/arm64` |
-| [kite-tui-aarch64-apple-darwin.tar.xz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-aarch64-apple-darwin.tar.xz.sha256) | 104 B | `native/darwin/arm64` |
-| [kite-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-aarch64-unknown-linux-gnu.tar.xz) | 3.8 MiB | `native/linux/arm64/glibc` |
-| [kite-tui-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-aarch64-unknown-linux-gnu.tar.xz.sha256) | 109 B | `native/linux/arm64/glibc` |
-| [kite-tui-installer.ps1](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-installer.ps1) | 21.8 KiB | `other` |
-| [kite-tui-installer.sh](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-installer.sh) | 52.8 KiB | `other` |
-| [kite-tui-x86_64-apple-darwin.tar.xz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-x86_64-apple-darwin.tar.xz) | 3.2 MiB | `native/darwin/x64` |
-| [kite-tui-x86_64-apple-darwin.tar.xz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-x86_64-apple-darwin.tar.xz.sha256) | 103 B | `native/darwin/x64` |
-| [kite-tui-x86_64-pc-windows-msvc.zip](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-x86_64-pc-windows-msvc.zip) | 4.1 MiB | `native/win/x64` |
-| [kite-tui-x86_64-pc-windows-msvc.zip.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-x86_64-pc-windows-msvc.zip.sha256) | 103 B | `native/win/x64` |
-| [kite-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-x86_64-unknown-linux-gnu.tar.xz) | 4.0 MiB | `native/linux/x64/glibc` |
-| [kite-tui-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/kite-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/x64/glibc` |
-| [sha256.sum](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/sha256.sum) | 603 B | `other` |
-| [source.tar.gz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/source.tar.gz) | 66.0 KiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.1/source.tar.gz.sha256) | 81 B | `other` |
+| [dist-manifest.json](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/dist-manifest.json) | 20.4 KiB | `other` |
+| [kite-tui-aarch64-apple-darwin.tar.xz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-aarch64-apple-darwin.tar.xz) | 2.9 MiB | `native/darwin/arm64` |
+| [kite-tui-aarch64-apple-darwin.tar.xz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-aarch64-apple-darwin.tar.xz.sha256) | 104 B | `native/darwin/arm64` |
+| [kite-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-aarch64-unknown-linux-gnu.tar.xz) | 3.7 MiB | `native/linux/arm64/glibc` |
+| [kite-tui-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-aarch64-unknown-linux-gnu.tar.xz.sha256) | 109 B | `native/linux/arm64/glibc` |
+| [kite-tui-installer.ps1](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-installer.ps1) | 21.8 KiB | `other` |
+| [kite-tui-installer.sh](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-installer.sh) | 52.8 KiB | `other` |
+| [kite-tui-x86_64-apple-darwin.tar.xz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-x86_64-apple-darwin.tar.xz) | 3.1 MiB | `native/darwin/x64` |
+| [kite-tui-x86_64-apple-darwin.tar.xz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-x86_64-apple-darwin.tar.xz.sha256) | 103 B | `native/darwin/x64` |
+| [kite-tui-x86_64-pc-windows-msvc.zip](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-x86_64-pc-windows-msvc.zip) | 4.1 MiB | `native/win/x64` |
+| [kite-tui-x86_64-pc-windows-msvc.zip.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-x86_64-pc-windows-msvc.zip.sha256) | 103 B | `native/win/x64` |
+| [kite-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-x86_64-unknown-linux-gnu.tar.xz) | 3.9 MiB | `native/linux/x64/glibc` |
+| [kite-tui-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/kite-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/x64/glibc` |
+| [sha256.sum](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/sha256.sum) | 603 B | `other` |
+| [source.tar.gz](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/source.tar.gz) | 73.2 KiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/KernelFreeze/kite-tui/releases/download/0.1.2/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -82,4 +82,4 @@ Install metadata for kite-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:26:46Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:07:52Z._
