@@ -30,7 +30,7 @@ Total: **5,509** lines of code across **22** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.1.2` (2026-12-03)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-12
 - **Assets in release**: 16
 
 ## Popularity
@@ -39,18 +39,18 @@ Total: **5,509** lines of code across **22** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 58 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 94
+- **Releases**: 3 · **Merged PRs**: 60 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 96
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 11 | 1 | 0 | 0 | 11 |
-| last60d | 2026-10-12 | 1 | 22 | 1 | 0 | 0 | 22 |
-| 90d | 2026-09-12 | 1 | 29 | 1 | 0 | 0 | 29 |
-| last180d | 2026-06-14 | 1 | 54 | 1 | 0 | 0 | 53 |
-| 360d | 2025-12-16 | 3 | 58 | 1 | 0 | 0 | 93 |
-| last720d | 2024-12-21 | 3 | 58 | 1 | 0 | 0 | 94 |
+| 30d | 2026-11-12 | 1 | 13 | 1 | 0 | 0 | 13 |
+| last60d | 2026-10-13 | 1 | 24 | 1 | 0 | 0 | 24 |
+| 90d | 2026-09-13 | 1 | 31 | 1 | 0 | 0 | 31 |
+| last180d | 2026-06-15 | 1 | 56 | 1 | 0 | 0 | 55 |
+| 360d | 2025-12-17 | 3 | 60 | 1 | 0 | 0 | 95 |
+| last720d | 2024-12-22 | 3 | 60 | 1 | 0 | 0 | 96 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for kite-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:50:57Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:38:55Z._
