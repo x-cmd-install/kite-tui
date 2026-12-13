@@ -45,12 +45,12 @@ Total: **5,509** lines of code across **22** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 13 | 1 | 0 | 0 | 13 |
-| last60d | 2026-10-13 | 1 | 24 | 1 | 0 | 0 | 24 |
-| 90d | 2026-09-13 | 1 | 31 | 1 | 0 | 0 | 31 |
-| last180d | 2026-06-15 | 1 | 56 | 1 | 0 | 0 | 55 |
-| 360d | 2025-12-17 | 3 | 60 | 1 | 0 | 0 | 95 |
-| last720d | 2024-12-22 | 3 | 60 | 1 | 0 | 0 | 96 |
+| 30d | 2026-11-13 | 1 | 10 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-14 | 1 | 24 | 1 | 0 | 0 | 17 |
+| 90d | 2026-09-14 | 1 | 31 | 1 | 0 | 0 | 28 |
+| last180d | 2026-06-16 | 1 | 56 | 1 | 0 | 0 | 55 |
+| 360d | 2025-12-18 | 3 | 60 | 1 | 0 | 0 | 95 |
+| last720d | 2024-12-23 | 3 | 60 | 1 | 0 | 0 | 96 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for kite-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:38:55Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:07:41Z._
