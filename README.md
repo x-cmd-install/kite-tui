@@ -14,11 +14,11 @@ x install kite-tui
 
 ## Code insight
 
-Total: **5,509** lines of code across **22** files in the top 5 languages.
+Total: **5,516** lines of code across **22** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 5,448 | 0 | 715 | 17 |
+| Rust | 5,455 | 0 | 715 | 17 |
 | Toml | 61 | 10 | 5 | 3 |
 | Markdown | 0 | 131 | 50 | 2 |
 
@@ -30,7 +30,7 @@ Total: **5,509** lines of code across **22** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.1.2` (2026-12-03)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-23
 - **Assets in release**: 16
 
 ## Popularity
@@ -39,18 +39,18 @@ Total: **5,509** lines of code across **22** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 63 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 99
+- **Releases**: 3 · **Merged PRs**: 64 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 100
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 11 | 1 | 0 | 0 | 11 |
-| last60d | 2026-10-23 | 1 | 20 | 1 | 0 | 0 | 20 |
-| 90d | 2026-09-23 | 1 | 31 | 1 | 0 | 0 | 31 |
-| last180d | 2026-06-25 | 1 | 58 | 1 | 0 | 0 | 58 |
-| 360d | 2025-12-27 | 3 | 63 | 1 | 0 | 0 | 98 |
-| last720d | 2025-01-01 | 3 | 63 | 1 | 0 | 0 | 99 |
+| 30d | 2026-11-23 | 1 | 12 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-24 | 1 | 21 | 0 | 0 | 0 | 21 |
+| 90d | 2026-09-24 | 1 | 32 | 0 | 0 | 0 | 32 |
+| last180d | 2026-06-26 | 1 | 58 | 0 | 0 | 0 | 59 |
+| 360d | 2025-12-28 | 3 | 64 | 0 | 0 | 0 | 99 |
+| last720d | 2025-01-02 | 3 | 64 | 0 | 0 | 0 | 100 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for kite-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:30:31Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:48:04Z._
