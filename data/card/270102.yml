@@ -1,0 +1,110 @@
+about:
+  description: "A terminal reader for Kagi News."
+  license: MIT
+  homepage: 
+  head: be2de40
+  archived: false
+  latestVersion: "0.1.2"
+  latestRelease: "0.1.2"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:51:06Z
+timeline:
+  created: 2026-05-22
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-03
+  lastRelease: 2026-12-03
+  lastPrerelease: 
+popularity:
+  star: 26
+  watcher: 1
+  fork: 1
+  release: 3
+  contributor: 1
+  pullRequest: 74
+  issue: 0
+language:
+  Rust: 190496
+totalBytes: 190496
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 12
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 12
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 23
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 23
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 35
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 35
+  last180d:
+    since: 2026-07-06
+    release: 1
+    mergedPR: 62
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 64
+  last360d:
+    since: 2026-01-07
+    release: 3
+    mergedPR: 69
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 104
+  last720d:
+    since: 2025-01-12
+    release: 3
+    mergedPR: 69
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 105
+total:
+  release: 3
+  mergedPR: 69
+  openPR: 0
+  closedIssue: 0
+  openIssue: 0
+  commit: 105
+---
+path: /home/runner/.x-repo/github.com/KernelFreeze/kite-tui
+collectedAt: 2027-01-02T05:51:07Z
+loc:
+  Rust:
+    code: 5455
+    comments: 0
+    blanks: 715
+    files: 17
+  Toml:
+    code: 61
+    comments: 10
+    blanks: 5
+    files: 3
+  Markdown:
+    code: 0
+    comments: 131
+    blanks: 50
+    files: 2
+total:
+  code: 5558
+  comments: 169
+  blanks: 775
+  files: 22
+---
+
+---
